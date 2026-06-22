@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" class="h-full">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Coolify + Bun + Tailwind</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body
+    class="h-full bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 text-slate-100 antialiased"
+  >
+    <main class="mx-auto flex min-h-full max-w-2xl flex-col items-center justify-center gap-8 px-6 py-16">
+      <span
+        class="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-4 py-1.5 text-sm font-medium text-emerald-300"
+      >
+        <span class="h-2 w-2 animate-pulse rounded-full bg-emerald-400"></span>
+        Deployed on self-hosted Coolify
+      </span>
+
+      <h1 class="text-center text-4xl font-bold tracking-tight sm:text-6xl">
+        It works.
+        <span
+          class="bg-gradient-to-r from-indigo-400 to-emerald-400 bg-clip-text text-transparent"
+          >Bun + Tailwind</span
+        >
+      </h1>
+
+      <p class="max-w-md text-center text-lg text-slate-400">
+        A minimal static page served by a Bun HTTP server, styled with Tailwind
+        CSS v4, containerized and shipped through Coolify.
+      </p>
+
+      <div class="grid w-full grid-cols-3 gap-3 text-center">
+        <div class="rounded-xl border border-white/10 bg-white/5 p-4">
+          <div class="text-2xl font-semibold text-indigo-300">Bun</div>
+          <div class="text-xs text-slate-500">runtime</div>
+        </div>
+        <div class="rounded-xl border border-white/10 bg-white/5 p-4">
+          <div class="text-2xl font-semibold text-sky-300">Tailwind</div>
+          <div class="text-xs text-slate-500">styling</div>
+        </div>
+        <div class="rounded-xl border border-white/10 bg-white/5 p-4">
+          <div class="text-2xl font-semibold text-emerald-300">Coolify</div>
+          <div class="text-xs text-slate-500">deploy</div>
+        </div>
+      </div>
+
+      <a
+        href="/health"
+        class="rounded-lg bg-indigo-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-indigo-400"
+        >Check /health</a
+      >
+    </main>
+  </body>
+</html>

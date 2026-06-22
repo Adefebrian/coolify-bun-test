@@ -1,0 +1,16 @@
+{
+  "name": "coolify-bun-test",
+  "version": "1.0.0",
+  "module": "server.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "bunx @tailwindcss/cli -i ./src/input.css -o ./public/styles.css --minify",
+    "start": "bun run server.ts",
+    "dev": "bunx @tailwindcss/cli -i ./src/input.css -o ./public/styles.css --watch & bun --watch server.ts"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "tailwindcss": "^4.1.0"
+  }
+}
